@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宽基指数涨跌幅对比 | 2026年</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:#f0f2f5;color:#333;padding:20px}
+.container{max-width:1500px;margin:0 auto}
+h1{text-align:center;font-size:24px;margin-bottom:8px;color:#1a1a2e}
+.subtitle{text-align:center;font-size:14px;color:#888;margin-bottom:6px}
+.update-time{text-align:center;font-size:12px;color:#aaa;margin-bottom:20px}
+.section{background:#fff;border-radius:12px;padding:24px;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,0.06)}
+.section-title{font-size:18px;font-weight:700;margin-bottom:16px;padding-left:12px;border-left:4px solid #e74c3c;color:#1a1a2e}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{padding:7px 10px;text-align:center;border-bottom:1px solid #eee;white-space:nowrap}
+th{background:#f8f9fa;font-weight:600;color:#555;position:sticky;top:0;z-index:2}
+td:first-child,th:first-child{text-align:left;font-weight:600;position:sticky;left:0;background:#fff;z-index:3}
+td:first-child{padding-left:12px}
+.up{color:#e74c3c;font-weight:600}
+.down{color:#2ecc71;font-weight:600}
+.flat{color:#999}
+.highlight-up{background:rgba(231,76,60,0.08)}
+.highlight-down{background:rgba(46,204,113,0.08)}
+.group-row td{background:#fafbfc;font-weight:700;font-size:13px;color:#555;padding:10px;text-align:left!important;border-bottom:2px solid #e0e0e0}
+.chart-container{position:relative;height:500px;margin-top:16px}
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;margin-left:6px;vertical-align:middle}
+.tag-a{background:#fde8e8;color:#e74c3c}
+.tag-hk{background:#fef3e2;color:#f39c12}
+.tag-us{background:#e8f4fd;color:#3498db}
+.summary-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px}
+.card{background:#fff;border-radius:10px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,0.05);text-align:center}
+.card-label{font-size:12px;color:#888;margin-bottom:4px}
+.card-value{font-size:17px;font-weight:700}
+.card-sub{font-size:11px;color:#aaa;margin-top:4px}
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.tab-btn{padding:8px 18px;border:1px solid #ddd;border-radius:8px;background:#fff;cursor:pointer;font-size:14px;transition:all 0.2s}
+.tab-btn.active{background:#1a1a2e;color:#fff;border-color:#1a1a2e}
+.tab-btn:hover:not(.active){background:#f0f0f0}
+footer{text-align:center;font-size:12px;color:#999;margin-top:20px;padding:12px}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>A股 · 港股 · 美股 宽基指数涨跌幅对比</h1>
+  <p class="subtitle">2026年1月 – 5月 | 按指数市值从大到小排序</p>
+  <div class="update-time">📅 数据更新时间：2026/5/28 16:37:11</div>
+
+  <div class="summary-cards">
+    <div class="card"><div class="card-label">🇨🇳 A股最强</div><div class="card-value up">科创50</div><div class="card-sub">YTD +37.20%</div></div>
+    <div class="card"><div class="card-label">🇨🇳 A股最弱</div><div class="card-value down">北证50</div><div class="card-sub">YTD -10.74%</div></div>
+    <div class="card"><div class="card-label">🇭🇰 港股最强</div><div class="card-value down">恒生指数</div><div class="card-sub">YTD -2.44%</div></div>
+    <div class="card"><div class="card-label">🇭🇰 港股最弱</div><div class="card-value down">恒生科技</div><div class="card-sub">YTD -11.37%</div></div>
+    <div class="card"><div class="card-label">🇺🇸 美股最强</div><div class="card-value up">纳斯达克</div><div class="card-sub">YTD +14.77%</div></div>
+    <div class="card"><div class="card-label">🇺🇸 美股最弱</div><div class="card-value down">中国金龙</div><div class="card-sub">YTD -12.11%</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📊 全市场宽基指数月度涨跌幅一览（%）| 按市值从大到小排序</div>
+    <div style="overflow-x:auto;max-height:700px;overflow-y:auto;">
+    <table>
+      <thead><tr><th style="min-width:120px;">指数</th><th>1月</th><th>2月</th><th>3月</th><th>4月</th><th>5月</th><th style="background:#fff8e1;">YTD累计</th></tr></thead>
+      <tbody><tr class="group-row"><td colspan="7">🇨🇳 A股</td></tr><tr><td>上证指数<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+3.76%</span></td><td class="highlight-up"><span class="up">+1.09%</span></td><td class="highlight-down"><span class="down">-6.51%</span></td><td class="highlight-up"><span class="up">+5.66%</span></td><td class="highlight-down"><span class="down">-0.33%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+3.27%</span></td></tr><tr><td>深证成指<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+5.03%</span></td><td class="highlight-up"><span class="up">+2.04%</span></td><td class="highlight-down"><span class="down">-7.02%</span></td><td class="highlight-up"><span class="up">+12.09%</span></td><td class="highlight-up"><span class="up">+4.99%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+17.28%</span></td></tr><tr><td>沪深300<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+1.65%</span></td><td class="highlight-up"><span class="up">+0.09%</span></td><td class="highlight-down"><span class="down">-5.53%</span></td><td class="highlight-up"><span class="up">+8.03%</span></td><td class="highlight-up"><span class="up">+2.22%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+6.14%</span></td></tr><tr><td>中证500<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+12.12%</span></td><td class="highlight-up"><span class="up">+3.44%</span></td><td class="highlight-down"><span class="down">-12.02%</span></td><td class="highlight-up"><span class="up">+9.61%</span></td><td class="highlight-up"><span class="up">+2.56%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+14.70%</span></td></tr><tr><td>中证1000<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+8.68%</span></td><td class="highlight-up"><span class="up">+3.71%</span></td><td class="highlight-down"><span class="down">-10.99%</span></td><td class="highlight-up"><span class="up">+10.00%</span></td><td class="highlight-up"><span class="up">+3.05%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+13.73%</span></td></tr><tr><td>中证2000<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+8.16%</span></td><td class="highlight-up"><span class="up">+4.80%</span></td><td class="highlight-down"><span class="down">-10.70%</span></td><td class="highlight-up"><span class="up">+8.34%</span></td><td class="highlight-up"><span class="up">+2.20%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+12.06%</span></td></tr><tr><td>国证2000<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+9.13%</span></td><td class="highlight-up"><span class="up">+4.07%</span></td><td class="highlight-down"><span class="down">-11.36%</span></td><td class="highlight-up"><span class="up">+9.65%</span></td><td class="highlight-up"><span class="up">+3.09%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+13.79%</span></td></tr><tr><td>万得小市值<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+8.05%</span></td><td class="highlight-up"><span class="up">+3.93%</span></td><td class="highlight-down"><span class="down">-9.81%</span></td><td class="highlight-up"><span class="up">+6.16%</span></td><td class="highlight-down"><span class="down">-2.74%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+4.57%</span></td></tr><tr><td>万得微盘股<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+10.58%</span></td><td class="highlight-up"><span class="up">+5.73%</span></td><td class="highlight-down"><span class="down">-7.87%</span></td><td class="highlight-up"><span class="up">+7.60%</span></td><td class="highlight-down"><span class="down">-6.56%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+8.29%</span></td></tr><tr><td>创业板指<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+4.47%</span></td><td class="highlight-down"><span class="down">-1.08%</span></td><td class="highlight-down"><span class="down">-3.79%</span></td><td class="highlight-up"><span class="up">+15.45%</span></td><td class="highlight-up"><span class="up">+12.18%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+28.78%</span></td></tr><tr><td>科创50<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+12.29%</span></td><td class="highlight-down"><span class="down">-1.42%</span></td><td class="highlight-down"><span class="down">-15.57%</span></td><td class="highlight-up"><span class="up">+25.05%</span></td><td class="highlight-up"><span class="up">+17.39%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+37.20%</span></td></tr><tr><td>北证50<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+6.33%</span></td><td class="highlight-up"><span class="up">+0.36%</span></td><td class="highlight-down"><span class="down">-18.79%</span></td><td class="highlight-up"><span class="up">+6.55%</span></td><td class="highlight-down"><span class="down">-3.34%</span></td><td class="highlight-down" style="font-weight:700;"><span class="down">-10.74%</span></td></tr><tr><td>中证转债<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+5.82%</span></td><td class="highlight-up"><span class="up">+0.90%</span></td><td class="highlight-down"><span class="down">-7.41%</span></td><td class="highlight-up"><span class="up">+6.13%</span></td><td class="highlight-down"><span class="down">-1.45%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+3.39%</span></td></tr><tr><td>中证REITs<span class="tag tag-a">A股</span></td><td class="highlight-up"><span class="up">+3.98%</span></td><td class="highlight-down"><span class="down">-1.66%</span></td><td class="highlight-down"><span class="down">-2.51%</span></td><td class="highlight-down"><span class="down">-1.08%</span></td><td class="highlight-down"><span class="down">-3.07%</span></td><td class="highlight-down" style="font-weight:700;"><span class="down">-4.42%</span></td></tr><tr class="group-row"><td colspan="7">🇭🇰 港股</td></tr><tr><td>恒生指数<span class="tag tag-hk">港股</span></td><td class="highlight-up"><span class="up">+6.85%</span></td><td class="highlight-down"><span class="down">-2.76%</span></td><td class="highlight-down"><span class="down">-6.92%</span></td><td class="highlight-up"><span class="up">+3.99%</span></td><td class="highlight-down"><span class="down">-2.99%</span></td><td class="highlight-down" style="font-weight:700;"><span class="down">-2.44%</span></td></tr><tr><td>恒生国企<span class="tag tag-hk">港股</span></td><td class="highlight-up"><span class="up">+4.53%</span></td><td class="highlight-down"><span class="down">-4.91%</span></td><td class="highlight-down"><span class="down">-5.48%</span></td><td class="highlight-up"><span class="up">+3.67%</span></td><td class="highlight-down"><span class="down">-3.66%</span></td><td class="highlight-down" style="font-weight:700;"><span class="down">-6.16%</span></td></tr><tr><td>恒生科技<span class="tag tag-hk">港股</span></td><td class="highlight-up"><span class="up">+3.67%</span></td><td class="highlight-down"><span class="down">-10.15%</span></td><td class="highlight-down"><span class="down">-9.50%</span></td><td class="highlight-up"><span class="up">+4.76%</span></td><td class="highlight-up"><span class="up">+0.35%</span></td><td class="highlight-down" style="font-weight:700;"><span class="down">-11.37%</span></td></tr><tr class="group-row"><td colspan="7">🇺🇸 美股</td></tr><tr><td>道琼斯<span class="tag tag-us">美股</span></td><td class="highlight-up"><span class="up">+1.73%</span></td><td class="highlight-up"><span class="up">+0.17%</span></td><td class="highlight-down"><span class="down">-5.38%</span></td><td class="highlight-up"><span class="up">+7.14%</span></td><td class="highlight-up"><span class="up">+2.00%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+5.37%</span></td></tr><tr><td>标普500<span class="tag tag-us">美股</span></td><td class="highlight-up"><span class="up">+1.37%</span></td><td class="highlight-down"><span class="down">-0.87%</span></td><td class="highlight-down"><span class="down">-5.09%</span></td><td class="highlight-up"><span class="up">+10.42%</span></td><td class="highlight-up"><span class="up">+4.32%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+9.86%</span></td></tr><tr><td>纳斯达克<span class="tag tag-us">美股</span></td><td class="highlight-up"><span class="up">+0.95%</span></td><td class="highlight-down"><span class="down">-3.38%</span></td><td class="highlight-down"><span class="down">-4.75%</span></td><td class="highlight-up"><span class="up">+15.29%</span></td><td class="highlight-up"><span class="up">+7.16%</span></td><td class="highlight-up" style="font-weight:700;"><span class="up">+14.77%</span></td></tr><tr><td>中国金龙<span class="tag tag-us">美股</span></td><td class="highlight-up"><span class="up">+2.69%</span></td><td class="highlight-down"><span class="down">-5.88%</span></td><td class="highlight-down"><span class="down">-7.20%</span></td><td class="highlight-up"><span class="up">+2.59%</span></td><td class="highlight-down"><span class="down">-4.48%</span></td><td class="highlight-down" style="font-weight:700;"><span class="down">-12.11%</span></td></tr></tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📈 今年以来累计涨跌幅对比</div>
+    <div class="chart-container">
+      <canvas id="ytdChart"></canvas>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📉 月度涨跌幅走势</div>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showChart('all',this)">全部</button>
+      <button class="tab-btn" onclick="showChart('A',this)">A股</button>
+      <button class="tab-btn" onclick="showChart('stock',this)">A股股票指数</button>
+      <button class="tab-btn" onclick="showChart('HK',this)">港股</button>
+      <button class="tab-btn" onclick="showChart('US',this)">美股</button>
+    </div>
+    <div class="chart-container">
+      <canvas id="monthlyChart"></canvas>
+    </div>
+  </div>
+
+  <footer>数据来源于万得Wind金融数据服务 | A股涨跌色：红涨绿跌 | 每日16:00后自动更新</footer>
+</div>
+<script>
+const tagColors={A:'#e74c3c',HK:'#f39c12',US:'#3498db'};
+const ytdData=[{"label":"上证指数","value":3.270225053164144,"tag":"A"},{"label":"深证成指","value":17.278126021255424,"tag":"A"},{"label":"沪深300","value":6.140049633579769,"tag":"A"},{"label":"中证500","value":14.702829120884275,"tag":"A"},{"label":"中证1000","value":13.725102958679592,"tag":"A"},{"label":"中证2000","value":12.064697196267527,"tag":"A"},{"label":"国证2000","value":13.794516585240423,"tag":"A"},{"label":"万得小市值","value":4.573037498179144,"tag":"A"},{"label":"万得微盘股","value":8.288081426783101,"tag":"A"},{"label":"创业板指","value":28.780863956642943,"tag":"A"},{"label":"科创50","value":37.1998214551406,"tag":"A"},{"label":"北证50","value":-10.742625466006682,"tag":"A"},{"label":"中证转债","value":3.3889001829640275,"tag":"A"},{"label":"中证REITs","value":-4.422925639821962,"tag":"A"},{"label":"恒生指数","value":-2.4360782098231337,"tag":"HK"},{"label":"恒生国企","value":-6.162101399197639,"tag":"HK"},{"label":"恒生科技","value":-11.374225432289453,"tag":"HK"},{"label":"道琼斯","value":5.369981955043013,"tag":"US"},{"label":"标普500","value":9.858447155065363,"tag":"US"},{"label":"纳斯达克","value":14.769561470424852,"tag":"US"},{"label":"中国金龙","value":-12.10798779240717,"tag":"US"}];
+const monthlyData=[{"label":"上证指数","values":[3.7567652009151242,1.0913223602092348,-6.510396648474137,5.660275549480187,-0.328781780820242],"tag":"A"},{"label":"深证成指","values":[5.034151520663177,2.035775301653042,-7.01644487892108,12.090027860113306,4.993132572786463],"tag":"A"},{"label":"沪深300","values":[1.650348925361711,0.0913661146453526,-5.532156989283843,8.028242442764565,2.2239094710128304],"tag":"A"},{"label":"中证500","values":[12.1216464382492,3.4398101910036782,-12.02443855424471,9.612042030530432,2.559674231989928],"tag":"A"},{"label":"中证1000","values":[8.684077479697926,3.706664922239744,-10.99179519766752,10.001377979881498,3.051799464085869],"tag":"A"},{"label":"中证2000","values":[8.16207390665047,4.795248045995604,-10.703091863545977,8.338139725680938,2.196125322059461],"tag":"A"},{"label":"国证2000","values":[9.132227918488045,4.066900873720547,-11.35987759686562,9.653028950007236,3.087192627425872],"tag":"A"},{"label":"万得小市值","values":[8.052026711031735,3.92768323098156,-9.80910897037639,6.1603212632519,-2.740807820794844],"tag":"A"},{"label":"万得微盘股","values":[10.581364148524997,5.72794682172213,-7.870693403707241,7.595427994364901,-6.563341733860573],"tag":"A"},{"label":"创业板指","values":[4.469946958793947,-1.077293170170479,-3.7866658611002135,15.453617796197738,12.18147799648639],"tag":"A"},{"label":"科创50","values":[12.289837821752725,-1.416456870279592,-15.571027271138838,25.052534386143655,17.388260155563763],"tag":"A"},{"label":"北证50","values":[6.325888797095303,0.36433678299763184,-18.79086349235264,6.552964455374943,-3.3381199768436676],"tag":"A"},{"label":"中证转债","values":[5.822321610083359,0.8952241902639768,-7.410510281797422,6.126100189191419,-1.453291220183317],"tag":"A"},{"label":"中证REITs","values":[3.9763779780386477,-1.6646791559910556,-2.5084197056347013,-1.0780431998097195,-3.071899962370228],"tag":"A"},{"label":"恒生指数","values":[6.853425639881161,-2.7625039662819484,-6.918372665368411,3.9873504022488238,-2.98864897641381],"tag":"HK"},{"label":"恒生国企","values":[4.525740210552764,-4.9114047411799255,-5.47650034031305,3.672306939087444,-3.6561416199119345],"tag":"HK"},{"label":"恒生科技","values":[3.6657130736514665,-10.149033433714926,-9.498544135278642,4.763625258612159,0.35431874728000246],"tag":"HK"},{"label":"道琼斯","values":[1.7251836068650217,0.17477128891216775,-5.382854151421689,7.1439838710477765,1.9981817500716037],"tag":"US"},{"label":"标普500","values":[1.3662990285588927,-0.8668358545790955,-5.09327099760426,10.423342503354505,4.318900930918379],"tag":"US"},{"label":"纳斯达克","values":[0.945831230458305,-3.382559409287089,-4.753705740329728,15.29218925061473,7.160524676094737],"tag":"US"},{"label":"中国金龙","values":[2.6898671136055263,-5.882999580977399,-7.2012081254405835,2.5886488591553958,-4.476086689808967],"tag":"US"}];
+const mLabels=["1月","2月","3月","4月","5月"];
+
+new Chart(document.getElementById('ytdChart'),{
+  type:'bar',
+  data:{
+    labels:ytdData.map(d=>d.label),
+    datasets:[{
+      data:ytdData.map(d=>d.value),
+      backgroundColor:ytdData.map(d=>tagColors[d.tag]+'99'),
+      borderColor:ytdData.map(d=>tagColors[d.tag]),
+      borderWidth:1.5,borderRadius:4
+    }]
+  },
+  options:{
+    indexAxis:'y',
+    responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>{const v=ctx.raw;return(v>0?'+':'')+v.toFixed(2)+'%'}}}},
+    scales:{x:{ticks:{callback:v=>v+'%'},grid:{color:'#f0f0f0'}},y:{ticks:{font:{size:11}},grid:{display:false}}}
+  }
+});
+
+let monthlyChart;
+const aC=['#e74c3c','#c0392b','#e67e22','#f39c12','#9b59b6','#8e44ad','#1abc9c','#16a085','#2ecc71','#27ae60','#d35400','#f1c40f','#95a5a6','#7f8c8d'];
+const hkC=['#f39c12','#e67e22','#d35400'];
+const usC=['#3498db','#2980b9','#1a5276','#154360'];
+
+function gc(tag,i){
+  const arr=tag==='A'?aC:tag==='HK'?hkC:usC;
+  return arr[i%arr.length];
+}
+
+function buildDS(filter){
+  const cnt={A:0,HK:0,US:0};
+  return monthlyData.filter(d=>{
+    if(filter==='all')return true;
+    if(filter==='stock')return d.tag==='A'&&!d.label.includes('转债')&&!d.label.includes('REITs');
+    return d.tag===filter;
+  }).map(d=>{
+    const c=gc(d.tag,cnt[d.tag]++);
+    return{label:d.label,data:d.values,borderColor:c,backgroundColor:c+'22',pointBackgroundColor:c,pointRadius:4,pointHoverRadius:6,borderWidth:2,tension:0.3,fill:false};
+  });
+}
+
+function showChart(filter,btn){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  if(monthlyChart)monthlyChart.destroy();
+  monthlyChart=new Chart(document.getElementById('monthlyChart'),{
+    type:'line',
+    data:{labels:mLabels,datasets:buildDS(filter)},
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      interaction:{mode:'index',intersect:false},
+      plugins:{tooltip:{callbacks:{label:ctx=>{const v=ctx.raw;return ctx.dataset.label+': '+(v>0?'+':'')+v.toFixed(2)+'%'}}}},
+      scales:{y:{ticks:{callback:v=>v+'%'},grid:{color:'#f0f0f0'}},x:{grid:{display:false}}}
+    }
+  });
+}
+showChart('all',document.querySelector('.tab-btn'));
+</script>
+</body>
+</html>
